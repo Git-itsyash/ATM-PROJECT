@@ -1,75 +1,55 @@
-# 💳 ATM Management System (Python + MySQL)
+<div align="center">
 
-A simple command-line **ATM system** built using **Python**, **MySQL**, and **Tabulate**.  
-This project allows users to:
+# 💳✨ ATM MANAGEMENT SYSTEM  
+### *A Python + MySQL Based Banking Simulator*
 
-✔ Sign Up  
-✔ Sign In  
-✔ Deposit Money  
-✔ Withdraw Money  
-✔ Check Balance  
-
-It demonstrates **database connectivity**, **CRUD operations**, **login system**, and **basic banking operations**.
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
+![MySQL](https://img.shields.io/badge/MySQL-Database-orange?logo=mysql)
+![Status](https://img.shields.io/badge/Project-Active-brightgreen)
+![License](https://img.shields.io/badge/License-Free-lightgrey)
 
 ---
 
-## 🚀 Features
+### 🚀 A simple yet powerful command-line ATM application  
+Manage accounts, deposit, withdraw & check balances securely!
 
-### 🔐 User Authentication
-- New users can **sign up** by creating a username & PIN.
-- Existing users can **sign in** using saved credentials.
-
-### 💰 Deposit Money
-- Adds money to the user's account.
-- Automatically creates a balance row if not present.
-
-### 🏧 Withdraw Money
-- Withdraws money only if the balance is sufficient.
-- Prevents negative balance.
-
-### 🧾 Check Balance
-- Displays total available balance in a clean table using `tabulate`.
-
-### 🗄 MySQL Database Integration
-- Stores:
-  - User login credentials
-  - User account balance
+</div>
 
 ---
 
-## 🛠️ Technologies Used
+## 🌟 Features
 
-| Technology | Purpose |
-|-----------|---------|
-| **Python** | Application logic |
-| **MySQL** | Database storage |
-| **Tabulate** | Formatting tables |
-| **PwInput** | Secure password input |
+### 🔐 **Secure Authentication**
+- Create an account (Sign Up)
+- Log in with username & PIN (Sign In)
+- Secure PIN input using `pwinput`
 
----
+### 💰 **Banking Operations**
+- Deposit money  
+- Withdraw money with balance validation  
+- Prevents negative balance  
+- Clean balance table using `tabulate`
 
-## 📂 Database Tables
-
-### **1. signup_user_data**
-Stores user login info.
-
-| Column | Type |
-|--------|------|
-| user_name | VARCHAR(50) |
-| user_id | INT |
-
-### **2. deposit**
-Stores user wallet balance.
-
-| Column | Type |
-|--------|------|
-| user_name | VARCHAR(255) |
-| depo_amount | INT DEFAULT 0 |
+### 🗄 **MySQL Database Connectivity**
+- Stores user credentials  
+- Stores all balances  
+- Automatically creates user entries if missing  
 
 ---
 
-## 📌 How to Run the Project
+## 🛠️ Tech Stack
 
-### **1️⃣ Install Required Libraries**
-```bash
-pip install mysql-connector-python tabulate pwinput
+| Technology | Role |
+|-----------|------|
+| 🐍 Python | Core application logic |
+| 🗄 MySQL | Database storage |
+| 📦 mysql-connector-python | Connecting Python ↔ MySQL |
+| 🔐 pwinput | Secure password typed input |
+| 📊 tabulate | Beautiful table formatting |
+
+---
+
+## 📂 Database Structure
+
+### **signup_user_data**
+Stores login information.
